@@ -5,7 +5,7 @@ Tom Opgenhoff · Controller / Financial Analyst
 
 Viele Unternehmen im Mittelstand planen und berichten noch in Excel. Dieses Projekt zeigt, wie ein moderner, datengetriebener Controlling-Prozess aussehen kann: Buchungen werden automatisch auf mögliche Fehler geprüft, Budget und Forecast entstehen nachvollziehbar aus Treibern, und die Geschäftsführung bekommt ein Cockpit mit Drill-down und Szenarien.
 
-> **Zum Einstieg:** Am schnellsten verschafft man sich mit dem [Abschlussbericht (PDF)](<Bericht/Abschlussbericht_Projekt_1_Software.pdf>) einen Überblick. Der Kurzbericht auf den ersten Seiten fasst alles in wenigen Minuten zusammen.
+> **Zum Einstieg:** Am schnellsten verschafft man sich mit dem [Abschlussbericht (PDF)](<Bericht/Abschlussbericht – Automatisiertes Finance Reporting & Forecasting.pdf>) einen Überblick. Der Kurzbericht auf den ersten Seiten fasst alles in wenigen Minuten zusammen.
 
 ---
 
