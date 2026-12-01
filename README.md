@@ -95,4 +95,4 @@ Die Notebooks lassen sich direkt hier auf GitHub lesen, inklusive aller Tabellen
 **© 2026 Tom Opgenhoff. Alle Rechte vorbehalten.**
 Ansehen ist ausdrücklich erwünscht. Wenn du das Projekt nutzen oder weiterentwickeln möchtest, melde dich bitte vorher kurz bei mir.
 
-**Kontakt:** [LinkedIn](LINKEDIN-LINK-EINFÜGEN)
+**Kontakt:** [LinkedIn](https://www.linkedin.com/in/tom-opgenhoff)
